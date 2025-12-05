@@ -1,0 +1,9 @@
+{
+  "node_id": "node:vijay:001",
+  "pub_fingerprint": "483b6d9f8f720cca69215e81219be5b5a5c1c38866734ef25370c2794de493cf",
+  "owner": "vijay",
+  "issued_at": 1730000000,
+  "valid_until": 1890000000,
+  "cert_version": "1.0",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJub2RlOnZpamF5OjAwMSIsImV4cCI6MTc2NDU4MDkyOH0.QEVJAuEuT0pLaqD_uW8flQ1uLKAnIZVyN7Sl_z_4NDw"
+}

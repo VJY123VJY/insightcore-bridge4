@@ -1,0 +1,4 @@
+[
+  {"event":"clean_start","ts":1700000900},
+  {"event":"tamper_detected","file":"src/node/node.py","expected":"abcd...","actual":"cdef...","ts":1700001200}
+]

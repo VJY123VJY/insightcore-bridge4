@@ -1,0 +1,10 @@
+cryptography
+pyjwt
+pydantic
+sqlalchemy
+mysqlclient
+requests
+fastapi
+uvicorn
+python-dotenv
+loguru

@@ -1,0 +1,6 @@
+{
+  "expected_pub_fingerprint": "483b6d9f8f720cca69215e81219be5b5a5c1c38866734ef25370c2794de493cf",
+  "generated_from": "src/node/keys/node_pub.pem",
+  "hash_algorithm": "sha256",
+  "last_updated": 1732900000
+}

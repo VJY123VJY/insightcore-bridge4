@@ -1,0 +1,42 @@
+[
+  {
+    "event": "handshake_attempt",
+    "node": "node:vijay:001",
+    "ok": true,
+    "ts": 1700001001
+  },
+  {
+    "event": "node_identity_verified",
+    "node_id": "node:vijay:001",
+    "ts": 1700001001
+  },
+  {
+    "event": "handshake_attempt",
+    "node": "node:vijay:001",
+    "ok": false,
+    "reason": "signature_mismatch",
+    "ts": 1700001101
+  },
+  {
+    "event": "node_identity_rejected",
+    "reason": "fingerprint_mismatch",
+    "expected": "483b6d9f8f720cca69215e81219be5b5a5c1c38866734ef25370c2794de493cf",
+    "actual": "483b6d9f8f720cca69215e81219be5b5a5c1c38866734ef25370c2794de493cf ",
+    "ts": 1764419914
+  },
+  {
+    "event": "node_identity_verified",
+    "node_id": "node:vijay:001",
+    "ts": 1764577390
+  },
+  {
+    "event": "node_identity_verified",
+    "node_id": "node:vijay:001",
+    "ts": 1764577453
+  },
+  {
+    "event": "node_identity_verified",
+    "node_id": "node:vijay:001",
+    "ts": 1764909455
+  }
+]

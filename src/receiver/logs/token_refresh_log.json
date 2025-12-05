@@ -1,0 +1,19 @@
+[
+  {
+    "event": "token_rejected",
+    "reason": "missing_token",
+    "ts": 1764577235
+  },
+  {
+    "event": "token_accepted",
+    "sub": "node:vijay:001",
+    "exp": 1764580928,
+    "ts": 1764577345
+  },
+  {
+    "event": "token_accepted",
+    "sub": "node:vijay:001",
+    "exp": 1764580928,
+    "ts": 1764577368
+  }
+]

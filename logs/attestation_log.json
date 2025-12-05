@@ -1,0 +1,26 @@
+[
+  {
+    "node": "node:vijay:001",
+    "attestation": {
+      "cpu": 5.1,
+      "memory": 30.2,
+      "integrity_hash": "abcd..."
+    },
+    "ts": 1700001005
+  },
+  {
+    "node": "node:vijay:001",
+    "attestation_flag": "hash_mismatch",
+    "ts": 1700001111
+  },
+  {
+    "node": "node:vijay:001",
+    "attestation": {},
+    "ts": 1764577390
+  },
+  {
+    "node": "node:vijay:001",
+    "attestation": {},
+    "ts": 1764577453
+  }
+]
